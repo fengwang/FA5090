@@ -1,4 +1,20 @@
-# FA5090
+# [FA5090 Journey](https://fengwang.github.io/posts/fa5090-optimization-journey/)
+
+
+ From 3.23% to 94.6% of Roofline on a Consumer Blackwell GPU RTX 5090.
+
+## The ladder that is possible to climb with FA5090
+
+| rung | median ms (B=1) | TFLOP/s | % roofline | x cuDNN |
+|---|---|---|---|---|
+| v0 | 827.725 | 7.97 | 3.90 | 0.0434 |
+| v1 | 96.355 | 68.47 | 33.54 | 0.3727 |
+| v2 | 60.858 | 108.40 | 53.09 | 0.5901 |
+| v3 | 41.516 | 158.90 | 77.83 | 0.8650 |
+| v4 | 38.229 | 172.57 | 84.52 | 0.9394 |
+| v5 | 35.767 | 184.45 | 90.34 | 1.0040 |
+| v7 | 34.175 | 193.04 | 94.55 | 1.0447 |
+
 
 ## FA5090 Optimization Checklist
 
